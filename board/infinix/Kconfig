@@ -3,3 +3,9 @@ config INFINIX_X670
     default n
     help
       Say Y if you want to include support for NOTE 12
+
+config INFINIX_X666
+    bool "Support HOT 20 5G"
+    default n
+    help
+      Say Y if you want to include support for HOT 20 5G (MT6833)
